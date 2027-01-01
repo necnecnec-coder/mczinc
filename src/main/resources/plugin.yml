@@ -1,0 +1,35 @@
+name: MCZinc
+version: '${version}'
+main: com.mczinc.MCZinc
+api-version: '1.21'
+description: Kirmizi ve Mavi takim sunucusu - hepsi tek pluginde
+softdepend: [floodgate]
+
+commands:
+  register: { description: Kayit ol, aliases: [kayit] }
+  login: { description: Giris yap, aliases: [giris] }
+  sifredegistir: { description: Sifreni degistir }
+  takim: { description: Takim menusu }
+  tc: { description: Takim sohbeti }
+  lider: { description: Lider menusu }
+  kirmizitakimlider: { description: Kirmizi takim liderini ayarla, permission: mczinc.admin }
+  mavitakimlider: { description: Mavi takim liderini ayarla, permission: mczinc.admin }
+  duello: { description: Duello daveti }
+  warp: { description: Warp noktasina git }
+  setwarp: { description: Warp ayarla, permission: mczinc.admin }
+  delwarp: { description: Warp sil, permission: mczinc.admin }
+  spawn: { description: Ana lobiye git }
+  us: { description: Takim merkezine git, aliases: [merkez] }
+  shop: { description: Anahtar marketi, aliases: [market] }
+  sell: { description: Esya sat, aliases: [sat] }
+  para: { description: Paran }
+  paragonder: { description: Para gonder }
+  kasa: { description: Kasa yonetimi, permission: mczinc.admin }
+  yetenek: { description: Seviye ve yetenekler, aliases: [skill] }
+  duyuru: { description: Ekrana yazi gonder, permission: mczinc.admin }
+  admin: { description: Yonetim menusu, permission: mczinc.admin, aliases: [zinc, mczinc] }
+
+permissions:
+  mczinc.admin:
+    description: MCZinc yonetim yetkisi
+    default: op

@@ -1,0 +1,92 @@
+# MCZinc ayarlari. Cogu ayar oyun icinden /admin menusuyle de degistirilebilir.
+
+giris:
+  # Kayitsiz/giris yapmamis oyuncu kac saniye sonra atilir
+  sure-saniye: 60
+  # Kac yanlis sifreden sonra atilir
+  max-deneme: 5
+  min-sifre-uzunlugu: 6
+  # Bedrock oyunculari (Floodgate) Xbox hesabiyla dogrulandigi icin sifresiz girer
+  bedrock-otomatik-giris: true
+
+takim:
+  # Takim arkadaslari birbirine vurabilsin mi
+  dost-atesi: false
+  # Takim arkadaslari birbirini parlak gorsun mu (Bedrock'ta gorunmez)
+  parlama: true
+  # Iki takim arasindaki en fazla oyuncu farki (0 = sinirsiz)
+  denge-farki: 0
+  # Olunce takim merkezinde dog (yatagi olmayanlar)
+  olunce-merkezde-dog: true
+  # Lider takim merkezini degistirebilsin mi
+  lider-merkez-ayarlar: true
+
+sohbet:
+  # {seviye} {onek} {isim} {mesaj}
+  format: "{seviye}{onek}{isim}<dark_gray>: <white>{mesaj}"
+  seviye-goster: true
+
+ekran-yazisi:
+  aktif: true
+  # Kac saniyede bir ekranda yazi ciksin (en az 15)
+  aralik-saniye: 180
+  # Yazi ekranda kac saniye kalsin
+  sure-saniye: 4
+  # baslik (ekran ortasi), alt-bar (envanterin ustu), boss-bar (ekranin tepesi)
+  stil: baslik
+  # "ust yazi|alt yazi"  -  {oyuncu} ve {takim} kullanilabilir
+  yazilar:
+    - "<gold><bold>ZINC|<gray>{takim} <gray>takımındasın, iyi oyunlar {oyuncu}!"
+    - "<yellow><bold>KASALAR|<gray>/shop ile anahtar al"
+    - "<red><bold>DÜELLO|<gray>/duello oyuncu yazıp rakibini çağır"
+    - "<aqua><bold>GÜÇLEN|<gray>/yetenek ile puanlarını harca"
+    - "<green><bold>SATIŞ|<gray>/sell ile eşyalarını sat"
+
+sinir:
+  # Haritayi ikiye bolen cizgi. /admin > Sinir menusunden ayarla.
+  aktif: false
+  dunya: world
+  eksen: X
+  konum: 0.0
+  # true ise cizginin eksi tarafi Kirmizi takimin
+  kirmizi-eksi-tarafta: true
+  dusman-girebilir: true
+  dusman-kirabilir: false
+  patlama-korumasi: true
+
+isinlanma:
+  bekleme-saniye: 3
+
+duello:
+  sadece-rakip-takim: true
+  davet-suresi-saniye: 30
+  geri-sayim-saniye: 5
+  kazanan-odulu: 0
+
+ekonomi:
+  baslangic-parasi: 100
+  # Fiyati belli olmayan esyalarin satis fiyati
+  varsayilan-satis-fiyati: 1.0
+
+yetenek:
+  max-seviye: 50
+  # Sonraki seviye icin gereken XP = taban + (seviye - 1) * artis
+  xp-taban: 100
+  xp-artis: 50
+  seviye-parasi: 100
+  seviye-puani: 1
+  sifirlama-ucreti: 1000
+  xp:
+    canavar: 5
+    boss: 250
+    oyuncu: 30
+    maden: 4
+    degerli-maden: 12
+    hasat: 1
+  liste:
+    guc: { max: 10, deger: 0.5 }
+    can: { max: 10, deger: 2.0 }
+    savunma: { max: 5, deger: 1.0 }
+    madencilik: { max: 10, deger: 0.08 }
+    hiz: { max: 5, deger: 0.03 }
+    bereket: { max: 10, deger: 0.05 }
