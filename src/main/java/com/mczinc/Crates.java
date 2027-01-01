@@ -390,7 +390,7 @@ final class Crates implements Listener {
                     cancel();
                     return;
                 }
-                if (step++ < 25) {
+                if (step++ < 25 && !crate.items.isEmpty()) {
                     ItemStack random = crate.items.get(ThreadLocalRandom.current().nextInt(crate.items.size()));
                     menu.set(13, random.clone());
                     p.playSound(p.getLocation(), Sound.UI_BUTTON_CLICK, 0.4f, 1.4f);

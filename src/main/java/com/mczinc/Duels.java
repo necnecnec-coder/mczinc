@@ -187,9 +187,9 @@ final class Duels implements Listener {
         Data.Profile profile = plugin.data.get(p);
         if (profile.returnLocation == null || inDuel(p)) return;
         Location back = Yml.loc(profile.returnLocation);
+        if (back != null && !p.teleport(back)) return;
         profile.returnLocation = null;
         plugin.data.dirty();
-        if (back != null) p.teleport(back);
     }
 
     private void end(UUID loserId) {

@@ -531,6 +531,7 @@ final class Teams implements Listener {
 
     private boolean entryBlocked(Player p, Location to) {
         return !plugin.getConfig().getBoolean("sinir.dusman-girebilir", true) && !plugin.isAdmin(p)
+                && !plugin.duels.inDuel(p)
                 && inEnemySide(teamOf(p), to);
     }
 
